@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiRGB.MainPage"
+             BackgroundColor="#FFF8DC">
+
+    <VerticalStackLayout Padding="20"
+                         >
+
+        <BoxView x:Name="quoteLabel"
+                 HeightRequest="300"
+                 Color="White"
+                 />
+
+        <Grid ColumnDefinitions="*,16*,*"
+              RowDefinitions="100,100,100">
+            <Slider x:Name="colorR" Grid.Row="0" Grid.Column="1"
+        Minimum="0" Maximum="255" Value="255"
+        ValueChanged="ColorOnChange"/>
+            <Slider x:Name="colorG" Grid.Row="1" Grid.Column="1"
+        Minimum="0" Maximum="255" Value="255"
+        ValueChanged="ColorOnChange"/>
+            <Slider x:Name="colorB" Grid.Row="2" Grid.Column="1"
+        Minimum="0" Maximum="255" Value="255"
+        ValueChanged="ColorOnChange"/>
+            <Label Text="R" Grid.Row="0" Grid.Column="0" HorizontalOptions="Center"/>
+            <Label Text="G" Grid.Row="1" Grid.Column="0" HorizontalOptions="Center"/>
+            <Label Text="B" Grid.Row="2" Grid.Column="0" HorizontalOptions="Center"/>
+            <Label Text="255" Grid.Row="0" Grid.Column="2" x:Name="texR" HorizontalOptions="Center"/>
+            <Label Text="255" Grid.Row="1" Grid.Column="2" x:Name="texG" HorizontalOptions="Center"/>
+            <Label Text="255" Grid.Row="2" Grid.Column="2" x:Name="texB" HorizontalOptions="Center"/>
+        </Grid>
+        <Button Text="Pobierz" Clicked="pob" BackgroundColor="LawnGreen"  HorizontalOptions="Center"/>
+        <Label  HorizontalOptions="Center" x:Name="wyn" FontSize="40"/>
+
+
+    </VerticalStackLayout>
+
+</ContentPage>
